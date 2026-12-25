@@ -1626,7 +1626,7 @@ with zipfile.ZipFile(zip_path, 'r') as zf:
 2. 提取docx/txt文字材料（markitdown或PyMuPDF）
 3. 对图片材料执行OCR（PaddleOCR → OCR.space → Tesseract降级）
 4. 合并文字+OCR结果，构建完整医学信息摘要
-5. 按21病种归类 → 核保规则匹配 → 生成评估报告
+5. 按21类系统导航归类并检索个人沉淀区扩展病种索引 → 核保规则匹配 → 生成评估报告
 
 **五、批量OCR踩坑清单**
 
